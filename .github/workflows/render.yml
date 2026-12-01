@@ -4,8 +4,6 @@ run-name: TS Agent render ${{ inputs.ts_render_request_id || github.event.client
 on:
   repository_dispatch:
     types: [ts_remotion_render]
-  push:
-    branches: ["ts-agent-render-*"]
   workflow_dispatch:
     inputs:
       ts_render_request_id:
