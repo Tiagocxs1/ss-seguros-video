@@ -1,7 +1,14 @@
 name: Render Video
+run-name: TS Agent render ${{ inputs.ts_render_request_id || 'manual' }}
 
 on:
   workflow_dispatch:
+    inputs:
+      ts_render_request_id:
+        description: Unique request ID supplied by TS Agent
+        required: false
+        type: string
+        default: ''
 
 permissions:
   contents: write
